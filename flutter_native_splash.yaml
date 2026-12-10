@@ -1,0 +1,24 @@
+flutter_native_splash:
+  web: false
+  ios: true
+
+  # Alle Plattformen außer Android 12+.
+  # CLÄP-Blau aus dem Figma-Splash (Node 63808:141245). Weicht bewusst leicht
+  # von primaryFixed (#4B6EE3) der App ab.
+  color: &splash_color '#3C6AFF'
+
+  image: assets/splash/splash.png
+  # Nicht true: blendet über Info.plist die Statusleiste der ganzen iOS-App aus.
+  fullscreen: false
+
+  android_gravity: fill
+  ios_content_mode: scaleAspectFill # beschneidet statt zu verzerren
+
+  # Android 12+ zeigt nur ein Icon in einem Kreis, kein Vollbild.
+  android_12:
+    color: *splash_color
+    # 960×960, Logo innerhalb des sicheren Kreises von 640 px.
+    image: assets/splash/splash_android12.png
+    # Vergrößert das Icon-Fenster von ~108dp auf ~128dp. Gleiche Farbe wie
+    # color, damit der Kreis unsichtbar bleibt.
+    icon_background_color: *splash_color

@@ -1,0 +1,116 @@
+publiccodeYmlVersion: 0.5.0
+name: CLÄP
+url: https://github.com/UXMAgermany/Claep
+isBasedOn:
+  - https://github.com/UXMAgermany/JUP
+softwareVersion: 0.2.2
+releaseDate: 2026-12-01
+platforms:
+  - android
+  - ios
+categories:
+  - online-community
+  - communications
+  - event-management
+  - survey
+  - digital-citizenship
+  - gamification
+organisation:
+  uri: https://uxma.com
+  name: UXMA
+developmentStatus: beta
+softwareType: standalone/mobile
+intendedAudience:
+  countries:
+    - DE
+  scope:
+    - education
+    - infrastructures
+    - local-authorities
+    - society
+description:
+  en:
+    localisedName: CLÄP – Youth App for Municipalities
+    shortDescription: CLÄP is a mobile app that connects young people with
+      their municipality through events, polls, news, and short videos.
+    longDescription:
+      'CLÄP is a mobile application for iOS and Android that connects young
+      people with the offerings of their municipality and strengthens their
+      participation in community life. One app serves several municipalities:
+      users pick their municipality on first start, and the app then shows
+      that municipality''s content, sections and colours. The app brings
+      together local events, news, and short videos in one central place, and
+      lets young people actively engage in community topics through surveys and
+      polls. In community groups and through comments, they connect and
+      exchange ideas with one another. A playful rewards system featuring
+      badges, leaderboards, and QR-code check-ins at youth meeting spots
+      encourages active on-site participation. A demo mode shows the app
+      without an account. CLÄP places particular emphasis on data protection:
+      optional usage analytics are pseudonymised, opt-in, and age-verified.
+      CLÄP is based on JUP!, the youth app of the Amt Süderbrarup, and is open
+      source under the EUPL-1.2 licence.'
+    features:
+      - Events
+      - Surveys & polls
+      - News
+      - Short videos
+      - Community groups
+      - Comments
+      - Badges & leaderboards
+      - QR-code check-ins
+      - Multiple municipalities
+      - Demo mode
+      - Push notifications
+      - Content sharing
+      - Profile & settings
+      - Dark mode
+  de-DE:
+    localisedName: CLÄP – Jugendapp für Gemeinden
+    shortDescription:
+      CLÄP ist eine mobile App, die Jugendliche mit ihrer Gemeinde über
+      Inhalte wie Events, Umfragen, News oder Kurzvideos/Shorts vernetzt.
+    longDescription: >-
+      CLÄP ist eine mobile Anwendung für iOS und Android, die junge Menschen
+      mit den Angeboten ihrer Gemeinde verbindet und ihre Beteiligung am
+      kommunalen Leben stärkt. Eine App bedient mehrere Gemeinden: Beim ersten
+      Start wählen Nutzer:innen ihre Gemeinde, danach zeigt die App deren
+      Inhalte, Bereiche und Farben. Die App bündelt lokale Veranstaltungen,
+      Nachrichten und Kurzvideos an einem zentralen Ort und ermöglicht es
+      Jugendlichen, sich über Umfragen und Abstimmungen aktiv in kommunale
+      Themen einzubringen. In Gruppen und über Kommentare vernetzen sie sich
+      untereinander und tauschen sich aus. Ein spielerisches Belohnungssystem
+      mit Abzeichen, Bestenlisten und QR-Code-Check-ins an Jugendtreffpunkten
+      motiviert zur aktiven Teilnahme vor Ort. Ein Demo-Modus zeigt die App
+      ohne Account.
+
+      CLÄP legt besonderen Wert auf Datenschutz: Eine optionale
+      Reichweitenmessung erfolgt ausschließlich pseudonymisiert, mit
+      ausdrücklicher Zustimmung und Altersprüfung. CLÄP basiert auf JUP!, der
+      Jugendapp des Amts Süderbrarup, und ist unter der EUPL-1.2 lizenziert.
+    features:
+      - Veranstaltungen
+      - Umfragen & Abstimmungen
+      - Neuigkeiten
+      - Kurzvideos (Shorts)
+      - Community-Gruppen
+      - Kommentare
+      - Abzeichen & Bestenlisten
+      - QR-Code-Check-ins
+      - Mehrere Gemeinden
+      - Demo-Modus
+      - Push-Benachrichtigungen
+      - Inhalte teilen
+      - Profil & Einstellungen
+      - Dark Mode
+legal:
+  license: EUPL-1.2
+maintenance:
+  type: internal
+  contacts:
+    - name: CLÄP Team
+      email: info-claep@uxma.com
+      affiliation: UXMA GmbH & Co. KG
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - de-DE

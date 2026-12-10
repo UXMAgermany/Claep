@@ -1,0 +1,36 @@
+[
+  {
+    "id": -1,
+    "documentId": "demo-sitzsaecke",
+    "title": "Mehr Sitzsäcke in der Bibliothek?",
+    "subTitle": "Chilliger Lernort oder braucht ihr das nicht?",
+    "type": "yes-no",
+    "maxVotes": 1,
+    "yesVoters": [{ "id": -1 }, { "id": -2 }, { "id": -3 }],
+    "noVoters": [],
+    "comments": [],
+    "allowCustomOptions": false,
+    "customOptions": [],
+    "viewCount": 0
+  },
+  {
+    "id": -2,
+    "documentId": "demo-konsolen-turnier",
+    "title": "Welches Konsolen-Turnier sollen wir machen?",
+    "subTitle": "Stimmt ab, worauf ihr am meisten Lust habt.",
+    "type": "multiple",
+    "maxVotes": 1,
+    "image": { "url": "assets/demo/konsolen_turnier.jpg" },
+    "options": [
+      { "text": "FIFA / EA Sports FC ⚽", "voters": [{ "id": -2 }, { "id": -3 }] },
+      { "text": "Mario Kart 🏎️", "voters": [] },
+      { "text": "Super Smash Bros. 💥", "voters": [] },
+      { "text": "Rocket League 🚗", "voters": [{ "id": -1 }] },
+      { "text": "Just Dance 🕺", "voters": [] }
+    ],
+    "comments": [],
+    "allowCustomOptions": false,
+    "customOptions": [],
+    "viewCount": 0
+  }
+]

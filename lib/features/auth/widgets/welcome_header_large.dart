@@ -1,0 +1,110 @@
+import 'package:auto_route/auto_route.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+import 'package:claep/features/tenant/controllers/tenant_provider.dart';
+import 'package:claep/features/tenant/controllers/tenant_theme_provider.dart';
+import 'package:claep/features/tenant/models/tenant_config.dart';
+import 'package:claep/router/controllers/app_router.gr.dart';
+import 'package:claep/shared/widgets/text.dart';
+
+/// Headline of the logged-out Home.
+String welcomeHeadline(TenantConfig? tenant) => tenant == null
+    ? 'Die Jugendapp für deine Gemeinde'
+    : 'Die Jugendapp für ${tenant.name}';
+
+class WelcomeHeaderLarge extends ConsumerWidget {
+  const WelcomeHeaderLarge({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    return Theme(
+      data: ref.watch(tenantThemeProvider).light,
+      child: Container(
+        width: double.infinity,
+        decoration: BoxDecoration(
+          color: Theme.of(context).colorScheme.primaryFixed,
+        ),
+        child: Stack(
+          clipBehavior: Clip.none,
+          children: [
+            // Star decoration - top left (overshoots edge)
+            Positioned(
+              left: 0,
+              top: -36,
+              child: SvgPicture.asset(
+                'assets/banners/star_left.svg',
+                width: 106,
+                height: 106,
+              ),
+            ),
+            // Ring decoration - bottom left (overshoots edge)
+            Positioned(
+              left: 0,
+              bottom: 16,
+              child: SvgPicture.asset(
+                'assets/banners/ring_left.svg',
+                width: 72,
+                height: 72,
+              ),
+            ),
+            // Star decoration - right side (overshoots edge)
+            Positioned(
+              right: 0,
+              bottom: 8,
+              child: SvgPicture.asset(
+                'assets/banners/star_right.svg',
+                width: 133,
+                height: 120,
+              ),
+            ),
+            // Main content
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 40, 16, 16),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Center(
+                    child: HeadlineMediumEmphasized(
+                      text: welcomeHeadline(ref.watch(currentTenantProvider)),
+                      color: Colors.white,
+                      textAlign: TextAlign.center,
+                      overflow: TextOverflow.visible,
+                    ),
+                  ),
+                  const SizedBox(height: 32),
+                  FilledButton(
+                    // Siehe WelcomeHeader: auf dem blauen Grund braucht der
+                    // Button eine weiße Fläche, sonst verschwindet er.
+                    style: FilledButton.styleFrom(
+                      backgroundColor: Colors.white,
+                      foregroundColor: Theme.of(
+                        context,
+                      ).colorScheme.onSurfaceVariant,
+                    ),
+                    onPressed: () {
+                      context.router.root.push(const RegisterRoute());
+                    },
+                    child: const Text('Registrieren'),
+                  ),
+                  const SizedBox(height: 8),
+                  OutlinedButton(
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: Colors.white,
+                      minimumSize: const Size(100, 40),
+                      side: const BorderSide(color: Colors.white),
+                    ),
+                    onPressed: () {
+                      context.router.root.push(const LoginRoute());
+                    },
+                    child: LabelLarge(text: 'Einloggen', color: Colors.white),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

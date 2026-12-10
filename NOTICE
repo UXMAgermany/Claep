@@ -1,0 +1,23 @@
+CLÄP
+Copyright (c) 2026 UXMA GmbH & Co. KG
+
+Licensed under the European Union Public Licence v1.2 (EUPL-1.2), see LICENSE.
+
+Origin
+------
+CLÄP is derived from JUP! 2.8.0, the youth app of the Amt Süderbrarup,
+Copyright (c) 2025 Amt Süderbrarup, licensed under the EUPL-1.2.
+Source: https://github.com/UXMAgermany/JUP
+
+Trademarks
+----------
+The name "CLÄP", the CLÄP logo and the app icons are trademarks of
+UXMA GmbH & Co. KG and are not covered by the EUPL-1.2.
+
+Third-party components
+----------------------
+- Boldonse, Copyright 2024 The Boldonse Project Authors,
+  SIL Open Font License 1.1 (assets/fonts/Boldonse/OFL.txt)
+- Work Sans, SIL Open Font License 1.1 (assets/fonts/Work_Sans/OFL.txt)
+- Dart and Flutter packages listed in pubspec.yaml, each under its own
+  licence (see pubspec.lock for exact versions).
