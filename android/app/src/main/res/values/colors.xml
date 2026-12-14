@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CLAEP brand blue color -->
+    <color name="claep_blue">#4B6EE3</color>
+    <color name="ic_launcher_background">#4B6EE3</color>
+</resources>

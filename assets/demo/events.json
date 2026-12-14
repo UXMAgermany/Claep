@@ -1,0 +1,84 @@
+{
+  "savedEvents": [
+    {
+      "id": -12
+    }
+  ],
+  "events": [
+    {
+      "id": -11,
+      "documentId": "demo-brettspielnachmittag",
+      "category": "gaming",
+      "title": "Brettspielnachmittag",
+      "subTitle": "Lasset die Würfel rollen",
+      "location": "Nachbarschaftszentrum Waldstraße",
+      "startsInDays": 14,
+      "startsAtHour": 16,
+      "image": {
+        "url": "assets/demo/brettspielnachmittag.jpg"
+      },
+      "participants": [
+        {
+          "id": -1
+        },
+        {
+          "id": -2
+        }
+      ],
+      "comments": [],
+      "contentBlocks": [
+        {
+          "__component": "event.text-block",
+          "body": "Wir holen verschiedene Brett- und Kartenspiele raus – von schnellen Runden bis zu Spielen, die etwas länger dauern. Du kannst eigene Spiele mitbringen oder einfach vor Ort etwas aussuchen. Komm mit Freund:innen oder alleine, es finden sich bestimmt Mitspielende. Snacks stehen bereit und neue Spielideen sind willkommen."
+        }
+      ],
+      "viewCount": 0
+    },
+    {
+      "id": -12,
+      "documentId": "demo-wald-aufraeumen",
+      "category": "other",
+      "title": "Wir räumen den Wald auf 🗑️",
+      "location": "Waldstück hinter dem Jugendzentrum",
+      "startsInDays": 21,
+      "startsAtHour": 15,
+      "image": {
+        "url": "assets/demo/wald_aufraeumen.jpg"
+      },
+      "participants": [
+        {
+          "id": -2
+        },
+        {
+          "id": -3
+        },
+        {
+          "id": -4
+        },
+        {
+          "id": -5
+        },
+        {
+          "id": -6
+        },
+        {
+          "id": -7
+        },
+        {
+          "id": -8
+        },
+        {
+          "id": -9
+        }
+      ],
+      "comments": [],
+      "contentBlocks": [
+        {
+          "__component": "event.text-block",
+          "body": "Wir treffen uns gemeinsam und sammeln Müll im Wald und an den Wegen. Handschuhe und Müllsäcke gibt es vor Ort, bitte zieh dir wetterfeste Kleidung und feste Schuhe an 🌧️ Danach sortieren wir den Müll und machen noch eine kleine Pause zusammen. Wenn es stark regnet, gibt es ein Update in der App."
+        }
+      ],
+      "viewCount": 0
+    }
+  ]
+}

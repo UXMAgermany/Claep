@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "AGP 8.x relies on a Gradle internal API (InternalProblems) removed in Gradle 9.6.0, which breaks the Android bundleRelease build. Keep the Gradle wrapper below 9.6 until AGP is upgraded to a Gradle-9.6+-compatible major.",
+      "matchManagers": ["gradle-wrapper"],
+      "allowedVersions": "<9.6"
+    }
+  ]
+}
